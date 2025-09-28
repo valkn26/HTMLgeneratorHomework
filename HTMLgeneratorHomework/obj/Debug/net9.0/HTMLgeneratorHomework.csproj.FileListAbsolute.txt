@@ -1,0 +1,14 @@
+/Users/vinhnguyen/RiderProjects/HTMLgeneratorHomework/HTMLgeneratorHomework/bin/Debug/net9.0/HTMLgeneratorHomework
+/Users/vinhnguyen/RiderProjects/HTMLgeneratorHomework/HTMLgeneratorHomework/bin/Debug/net9.0/HTMLgeneratorHomework.deps.json
+/Users/vinhnguyen/RiderProjects/HTMLgeneratorHomework/HTMLgeneratorHomework/bin/Debug/net9.0/HTMLgeneratorHomework.runtimeconfig.json
+/Users/vinhnguyen/RiderProjects/HTMLgeneratorHomework/HTMLgeneratorHomework/bin/Debug/net9.0/HTMLgeneratorHomework.dll
+/Users/vinhnguyen/RiderProjects/HTMLgeneratorHomework/HTMLgeneratorHomework/bin/Debug/net9.0/HTMLgeneratorHomework.pdb
+/Users/vinhnguyen/RiderProjects/HTMLgeneratorHomework/HTMLgeneratorHomework/obj/Debug/net9.0/HTMLgeneratorHomework.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vinhnguyen/RiderProjects/HTMLgeneratorHomework/HTMLgeneratorHomework/obj/Debug/net9.0/HTMLgeneratorHomework.AssemblyInfoInputs.cache
+/Users/vinhnguyen/RiderProjects/HTMLgeneratorHomework/HTMLgeneratorHomework/obj/Debug/net9.0/HTMLgeneratorHomework.AssemblyInfo.cs
+/Users/vinhnguyen/RiderProjects/HTMLgeneratorHomework/HTMLgeneratorHomework/obj/Debug/net9.0/HTMLgeneratorHomework.csproj.CoreCompileInputs.cache
+/Users/vinhnguyen/RiderProjects/HTMLgeneratorHomework/HTMLgeneratorHomework/obj/Debug/net9.0/HTMLgeneratorHomework.dll
+/Users/vinhnguyen/RiderProjects/HTMLgeneratorHomework/HTMLgeneratorHomework/obj/Debug/net9.0/refint/HTMLgeneratorHomework.dll
+/Users/vinhnguyen/RiderProjects/HTMLgeneratorHomework/HTMLgeneratorHomework/obj/Debug/net9.0/HTMLgeneratorHomework.pdb
+/Users/vinhnguyen/RiderProjects/HTMLgeneratorHomework/HTMLgeneratorHomework/obj/Debug/net9.0/HTMLgeneratorHomework.genruntimeconfig.cache
+/Users/vinhnguyen/RiderProjects/HTMLgeneratorHomework/HTMLgeneratorHomework/obj/Debug/net9.0/ref/HTMLgeneratorHomework.dll
